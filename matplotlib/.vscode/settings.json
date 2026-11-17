@@ -1,0 +1,4 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.defaultInterpreterPath": "d:\\GitHub\\my python project\\matplotlib\\venv\\Scripts\\python.exe"
+}
